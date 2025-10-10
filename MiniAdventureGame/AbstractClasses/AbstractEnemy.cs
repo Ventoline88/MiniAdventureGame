@@ -1,5 +1,4 @@
-﻿using MiniAdventureGame.Constants;
-using MiniAdventureGame.Interfaces;
+﻿using MiniAdventureGame.Interfaces;
 
 namespace MiniAdventureGame.AbstractClasses
 {
@@ -53,22 +52,11 @@ namespace MiniAdventureGame.AbstractClasses
             }
         }
         /// <summary>
-        /// Deals a random amount of damage to the player based on the max damage
+        /// Deals a random amount of damage to the player based on the max damage.
+        /// Also prints out a message depending on which enemy attacked.
         /// </summary>
         /// <param name="player">The target to attack</param>
-        public void Attack(IAttackable player)
-        {
-            int damage = Random.Next(MaxDamage) + 1;
-            player.TakeDamage(damage);
-
-            string attackMessage = EnemyConstants.ENEMY_ATTACK_MESSAGES[
-                Random.Next(EnemyConstants.ENEMY_ATTACK_MESSAGES.Length)];
-
-            Console.ForegroundColor = ConsoleColor.Red;
-            Console.WriteLine(MessageConstants.MESSAGE_ENEMY_ATTACK, Name, attackMessage, damage);
-            Console.WriteLine(MessageConstants.MESSAGE_PLAYER_REMAINING_HP + "\n", player.CurrentHP);
-            Console.ResetColor();
-        }
+        public abstract void Attack(IAttackable player);
 
         public virtual int GoldReward()
         {

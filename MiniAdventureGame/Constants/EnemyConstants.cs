@@ -83,14 +83,42 @@
             ENEMY_SKELETON,
             ENEMY_BANDIT
         };
+
         /// <summary>
-        /// The messages that can be displayed when being attacked by an enemy.
+        /// The messages that can be displayed when being attacked by a rat.
         /// </summary>
-        public static readonly string[] ENEMY_ATTACK_MESSAGES =
+        public static readonly string[] RAT_ATTACK_MESSAGES =
         {
-            " with a quick strike ",
-            " with a heavy strike ",
-            " with a tricky strike "
+            " with a quick bite ",
+            " with a deep bite ",
+            " with an infectious bite "
+        };
+        /// <summary>
+        /// The messages that can be displayed when being attacked by a goblin.
+        /// </summary>
+        public static readonly string[] GOBLIN_ATTACK_MESSAGES =
+        {
+            " with a dagger stab ",
+            " with a wooden branch strike ",
+            " with a rock throw "
+        };
+        /// <summary>
+        /// The messages that can be displayed when being attacked by a skeleton.
+        /// </summary>
+        public static readonly string[] SKELETON_ATTACK_MESSAGES =
+        {
+            " with a spear stab ",
+            " with an arrow shot ",
+            " with an axe strike "
+        };
+        /// <summary>
+        /// The messages that can be displayed when being attacked by a bandit.
+        /// </summary>
+        public static readonly string[] BANDIT_ATTACK_MESSAGES =
+        {
+            " with a sword slash ",
+            " with shield bash ",
+            " with a heavy punch ",
         };
     }
 }
